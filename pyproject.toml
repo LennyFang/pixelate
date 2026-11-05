@@ -8,13 +8,17 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
+    "fastapi>=0.162.0",
     "ffmpeg-python>=0.2.0",
     "numpy>=2.5.3",
     "opencv-python>=5.0.0.93",
+    "python-multipart>=0.0.32",
+    "uvicorn[standard]>=0.54.0",
 ]
 
 [project.scripts]
 pixelate = "pixelate.main:main"
+server = "pixelate.server.server:main"
 
 [build-system]
 requires = ["uv_build>=0.12.21,<0.13.0"]
